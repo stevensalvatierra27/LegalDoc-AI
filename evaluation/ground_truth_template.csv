@@ -1,0 +1,4 @@
+documento,campo,valor_referencia,fragmento_pagina,anotador,observaciones
+contrato_servicios_demo.pdf,tipo_documento,Contrato de prestación de servicios,Página 1,Revisor,Ejemplo de estructura; validar contra el PDF
+contrato_servicios_demo.pdf,parte_contratante,Comercial Andina S.A.C.,Página 1,Revisor,Ejemplo de estructura; validar contra el PDF
+contrato_servicios_demo.pdf,parte_proveedor,Servicios Integrales del Norte S.A.C.,Página 1,Revisor,Ejemplo de estructura; validar contra el PDF
